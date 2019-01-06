@@ -14,5 +14,5 @@ Despite this requirement above, there is still a lot of benefit to having a serv
 * No organizers required.
 * If you have the app, get customized notification about the games, see messages from the members, real-time location update or a live, urgent notification if the location has changed, without having to check the messages. Great for casual games that use free field space.
 * Location detection
-** Don't get notifications for games that are not near you, so you're not getting swamped with emails from that game you attended one time when you were travelling.
-** Or, make yourself available to be notified of games happening near you, even if you haven't signed up.
+  * Don't get notifications for games that are not near you, so you're not getting swamped with emails from that game you attended one time when you were travelling.
+  * Or, make yourself available to be notified of games happening near you, even if you haven't signed up.
