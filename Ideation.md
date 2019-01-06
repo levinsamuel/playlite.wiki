@@ -44,7 +44,7 @@ I found of few of these that have been dead for a number of years now, like [Hud
 
 ## 4. References
 
-* facebook.com
-* meetup.com
+* [Facebook](facebook.com)
+* [Meetup](meetup.com)
 * List I found about league software: https://www.softwareadvice.com/sports-league-management/
 * https://twitter.com/huddlersapp?lang=en&lang=en
