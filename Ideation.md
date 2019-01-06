@@ -16,3 +16,35 @@ Despite this requirement above, there is still a lot of benefit to having a serv
 * Location detection
   * Don't get notifications for games that are not near you, so you're not getting swamped with emails from that game you attended one time when you were travelling.
   * Or, make yourself available to be notified of games happening near you, even if you haven't signed up.
+* Cross-post on multiple sites, social media, maintain Facebook and Meetup groups as well if people are more comfortable with that.
+
+## 3. Market Survey
+
+The types of things I found fell into three categories:
+
+1. Existing general-purpose platforms for organizing things
+2. Expensive, business-level software for managing entire leagues
+3. A few pickup-focused apps that have since folded
+
+### Organization platforms
+
+The most common one is Facebook groups. Most of the games I've played have one of these. These are pretty convenient because they are free, you are notified of posts, you can comment on posts if there is an update, most people already have a Facebook, and of course there is all the other features like events, photos, group member lists, etc. The main drawback for me, and perhaps for others, is that you have to have a Facebook account to use it, and the Facebook app to really take advantage of some of the features. The main thing PlayLite would offer is the same if not better functionality for this use, but with nowhere near the weight and commitment of having a Facebook account and app, which many people understandably don't want to have. For a time I only kept my account active to interact with certain groups.
+
+Meetup is useful as well, but it doesn't offer as many features, there is a cost to organizers, and its interface isn't that great. I will make a note to look further into what can be done with Meetup because I am not certain I have used it to its fullest capacity.
+
+I have also seen groups that just use email lists, like Mail Chimp or Google Groups. I am not familiar with Mail Chimp, but Google Groups are nice just for their simplicity. Since they are just emails, you can use your own inbox app to customize your flow around them, and they are relatively easy for tech-averse people to use. This is the use case I am targeting; basically I want to create something that is as easy to use as this for those who don't want more than just an email update, but which offers more for app users.
+
+### League software
+
+This isn't really a competition but its worth mentioning. I've seen some use Team App for organizing games and practices. It's certainly overkill for a pickup game, and its interface is not great, very clunky. It's free to create a team but for pickup you don't want to have to actively manage member lists like that. The other league software is really geared for an entire organized league that needs to keep stats, rosters, collect fees, all that. I would like to be able to reproduce some of this functionality but it is not critical.
+
+### Pickup Apps
+
+I found of few of these that have been dead for a number of years now, like [Huddlers](https://twitter.com/huddlersapp?lang=en&lang=en). There doesn't seem to be anything actively used.
+
+## 4. References
+
+* facebook.com
+* meetup.com
+* List I found about league software: https://www.softwareadvice.com/sports-league-management/
+* https://twitter.com/huddlersapp?lang=en&lang=en
